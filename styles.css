@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff; /* Fondo blanco */
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+}
+
+
+header {
+    background: linear-gradient(135deg, #a6dcef 0%, #75c9e6 100%); /* Gradiente celeste pastel */
+    padding: 50px 20px;
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(166, 220, 239, 0.4);
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+header h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    font-size: 2.8rem;
+    color: #333;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+
+
+section {
+    background-color: #f8fdff; /* Fondo blanco con toque celeste muy suave */
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(166, 220, 239, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid #a6dcef; /* Borde celeste pastel */
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(166, 220, 239, 0.3);
+}
+
+section h2 {
+    color: #5aafcf; /* Celeste medio */
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #a6dcef; /* Borde celeste pastel */
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+
+.image-section {
+    text-align: center;
+    margin-bottom: 40px;
+    overflow: hidden;
+    border-left: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.image-section img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(166, 220, 239, 0.3);
+    transition: transform 0.5s ease;
+    border: 3px solid #a6dcef; /* Borde celeste pastel */
+}
+
+.image-section img:hover {
+    transform: scale(1.02);
+    border-color: #75c9e6; /* Cambia a celeste más intenso al pasar el cursor */
+}
+
+.caption {
+    font-style: italic;
+    color: #5aafcf; /* Celeste medio */
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+
+.images-gallery {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.images-gallery figure {
+    flex: 1 1 300px;
+    max-width: 45%;
+    text-align: center;
+    background-color: #f0f9fd; /* Fondo celeste muy suave */
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(166, 220, 239, 0.2);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    border: 1px solid #a6dcef; /* Borde celeste pastel */
+}
+
+.images-gallery figure:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(166, 220, 239, 0.4);
+    border-color: #75c9e6; /* Cambia a celeste más intenso al pasar el cursor */
+}
+
+.images-gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+    filter: drop-shadow(0 5px 10px rgba(166, 220, 239, 0.3));
+}
+
+.images-gallery img:hover {
+    transform: scale(1.05);
+}
+
+figcaption {
+    margin-top: 15px;
+    font-style: italic;
+    color: #5aafcf; /* Celeste medio */
+    font-weight: 500;
+}
+
+ul {
+    list-style-type: none;
+    margin-left: 0;
+    padding: 20px;
+    background-color: #f0f9fd; /* Fondo celeste muy suave */
+    border-radius: 12px;
+    border: 1px solid #a6dcef; /* Borde celeste pastel */
+}
+
+ul li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+    font-weight: 400;
+    color: #444;
+}
+
+ul li:before {
+    content: '✦'; /* Símbolo de estrella */
+    position: absolute;
+    left: 0;
+    color: #5aafcf; /* Celeste medio */
+    font-weight: bold;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+    color: #444;
+    line-height: 1.7;
+}
+
+
+footer {
+    background: linear-gradient(135deg, #75c9e6 0%, #a6dcef 100%); /* Gradiente celeste */
+    color: #333;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+    box-shadow: 0 -4px 20px rgba(166, 220, 239, 0.3);
+    clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+}
+
+footer p {
+    font-weight: 400;
+    color: #333;
+    margin: 0;
+    font-size: 1rem;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+
+.soft-effect {
+    text-shadow: 0 0 5px #a6dcef, 0 0 10px #a6dcef;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #a6dcef 0%, #75c9e6 100%);
+    color: #333;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(166, 220, 239, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(166, 220, 239, 0.6);
+}
+
+
+@media (max-width: 768px) {
+    header {
+        clip-path: none;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .images-gallery figure {
+        max-width: 100%;
+    }
+    
+    section {
+        padding: 20px;
+    }
+    
+    footer {
+        clip-path: none;
+    }
+} 
+.aqua-glow {
+    background: linear-gradient(90deg, #000000ff, #000000ff, #000000ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 3rem;
+    animation: glow 3s ease-in-out infinite alternate,
+               float 4s ease-in-out infinite;
+}
+
+
+
+
+
